@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q01",
+    "lang": "en",
+    "question": "How high above the ground should the working surface of a street food cart be?",
+    "expect": "hygiene-stall"
+  },
+  {
+    "id": "q02",
+    "lang": "en",
+    "question": "Can I cook in a brass pot or a non-food-grade plastic container?",
+    "expect": "hygiene-people-utensils"
+  },
+  {
+    "id": "q03",
+    "lang": "en",
+    "question": "What should I do with leftover cooked food at the end of the day?",
+    "expect": "hygiene-food-day"
+  },
+  {
+    "id": "q04",
+    "lang": "en",
+    "question": "What annual turnover can stay on FSSAI basic registration after 1 April 2026?",
+    "expect": "registration-who"
+  },
+  {
+    "id": "q05",
+    "lang": "en",
+    "question": "How do I apply for FSSAI registration on FoSCoS and what reference number do I get?",
+    "expect": "registration-apply"
+  },
+  {
+    "id": "q06",
+    "lang": "en",
+    "question": "What kind of water should I use to cook and wash utensils at a food stall?",
+    "expect": "water-safe"
+  },
+  {
+    "id": "q07",
+    "lang": "en",
+    "question": "Is it safe to put ice made from untreated water into juice?",
+    "expect": "ice-safe"
+  },
+  {
+    "id": "q08",
+    "lang": "en",
+    "question": "What is the FSSAI limit for total polar compounds in frying oil?",
+    "expect": "oil-limit"
+  },
+  {
+    "id": "q09",
+    "lang": "en",
+    "question": "How many times can I reheat cooking oil, and how should I dispose of used oil?",
+    "expect": "oil-handling"
+  },
+  {
+    "id": "q10",
+    "lang": "en",
+    "question": "What fridge temperature does Schedule 4 Part I give for a street vendor, and how hot should gravy be held?",
+    "expect": "temperature-cold-hot"
+  },
+  {
+    "id": "q11",
+    "lang": "te",
+    "question": "ఆహారం అమ్ముతున్నప్పుడు ఈగలను చంపడానికి స్ప్రే చేయొచ్చా?",
+    "expect": "pest-control"
+  },
+  {
+    "id": "q12",
+    "lang": "te",
+    "question": "వంట మొదలుపెట్టే ముందు చేతులు ఎలా కడగాలి?",
+    "expect": "handwashing"
+  },
+  {
+    "id": "q13",
+    "lang": "te",
+    "question": "వరి కోత తర్వాత ధాన్యం తేమ ఎంతకు ఆరబెట్టాలి?",
+    "expect": "postharvest-paddy"
+  },
+  {
+    "id": "q14",
+    "lang": "te",
+    "question": "వేరుశెనగను నిల్వ చేసేటప్పుడు అఫ్లాటాక్సిన్ తగ్గించడం ఎలా?",
+    "expect": "postharvest-groundnut"
+  },
+  {
+    "id": "q15",
+    "lang": "te",
+    "question": "మామిడి పండ్లను చల్లని గిడ్డంగిలో ఎంత ఉష్ణోగ్రత వద్ద ఉంచాలి?",
+    "expect": "postharvest-produce"
+  },
+  {
+    "id": "q16",
+    "lang": "te",
+    "question": "వండిన అన్నం లేదా కూరను మళ్లీ వేడి చేసినప్పుడు లోపలి ఉష్ణోగ్రత ఎంత ఉండాలి?",
+    "expect": "temperature-cool-reheat"
+  },
+  {
+    "id": "q17",
+    "lang": "te",
+    "question": "2026 ఏప్రిల్ 1 తర్వాత ఏ టర్నోవర్ వరకు ఎఫ్ఎస్ఎస్ఏఐ బేసిక్ రిజిస్ట్రేషన్ సరిపోతుంది?",
+    "expect": "registration-who"
+  },
+  {
+    "id": "q18",
+    "lang": "te",
+    "question": "వేపుడు నూనెలో టోటల్ పోలార్ కాంపౌండ్స్ పరిమితి ఎంత?",
+    "expect": "oil-limit"
+  },
+  {
+    "id": "q19",
+    "lang": "te",
+    "question": "జ్యూస్‌లో వేసే మంచు ఎలాంటి నీటితో చేయాలి?",
+    "expect": "ice-safe"
+  },
+  {
+    "id": "q20",
+    "lang": "te",
+    "question": "ఎఫ్ఎస్ఎస్ఏఐ హెల్ప్‌లైన్ నంబర్ ఎంత?",
+    "expect": "help-contacts"
+  }
+]
